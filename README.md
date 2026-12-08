@@ -60,8 +60,5 @@ Java Programming Project-Based Learning (PBL)
 ## Conclusion
 This project provides a simple and organized platform for conducting examinations and quizzes. It demonstrates the practical application of Java programming, JavaFX GUI development, collections, and file handling.
 
-## Team Members
-- Add team member names and roll numbers here.
 
-## Guide / Faculty
-- Add faculty name here.
+
